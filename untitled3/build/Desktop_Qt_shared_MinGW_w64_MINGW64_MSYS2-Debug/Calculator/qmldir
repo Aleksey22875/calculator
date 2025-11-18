@@ -1,0 +1,9 @@
+module Calculator
+typeinfo appCalculator.qmltypes
+prefer :/qt/qml/Calculator/
+Main 1.0 Main.qml
+CalcButton 1.0 CalcButton.qml
+FuncButton 1.0 FuncButton.qml
+DigitButton 1.0 DigitButton.qml
+ClearButton 1.0 ClearButton.qml
+
